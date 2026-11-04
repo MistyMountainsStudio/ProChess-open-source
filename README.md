@@ -6,7 +6,7 @@ For more information about ProChess, visit [prochessapp.com](https://www.proches
 
 ## Report an issue
 
-Please [report a bug](https://github.com/MistyMountainsStudio/ProChess-public/issues/new) with steps to reproduce the problem, the expected behavior, and your ProChess and macOS versions. For PGN-related issues, attach a ZIP file containing a sample PGN that reproduces the problem.
+Please [report a bug](https://github.com/MistyMountainsStudio/ProChess-public/issues/new?template=bug_report.md) with steps to reproduce the problem, the expected behavior, and your ProChess and macOS versions. For PGN-related issues, attach a ZIP file containing a sample PGN that reproduces the problem.
 
 Issues and attachments are public, so share only information you're comfortable making public. A GitHub account is required to submit an issue.
 
